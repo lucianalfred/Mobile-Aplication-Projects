@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <color name="primary">#007AFF</color> <!-- Azul iOS / destaque principal -->
+    <color name="primary_dark">#0051A8</color> <!-- Azul mais escuro -->
+    <color name="secondary">#6C757D</color> <!-- Cinza neutro -->
+    <color name="accent">#00C853</color> <!-- Verde sucesso / destaque secundário -->
+
+
+    <color name="background">#F5F7FA</color> <!-- Fundo geral -->
+    <color name="surface">#FFFFFF</color> <!-- Cartões e blocos -->
+    <color name="divider">#E0E0E0</color> <!-- Linhas e divisores -->
+    <color name="text_primary">#212121</color> <!-- Texto principal -->
+    <color name="text_secondary">#757575</color> <!-- Texto secundário -->
+    <color name="text_light">#FFFFFF</color> <!-- Texto em botões ou fundo escuro -->
+    <color name="error">#E53935</color> <!-- Erros -->
+    <color name="warning">#FFA000</color> <!-- Avisos -->
+    <color name="success">#43A047</color> <!-- Sucesso -->
+    <color name="info">#1E88E5</color> <!-- Informação -->
+    <color name="button_normal">@color/primary</color>
+    <color name="button_pressed">@color/primary_dark</color>
+    <color name="button_text">@color/text_light</color>
+
+    <color name="dark_background">#121212</color>
+    <color name="dark_surface">#1E1E1E</color>
+    <color name="dark_text_primary">#E0E0E0</color>
+    <color name="dark_text_secondary">#BDBDBD</color>
+</resources>
