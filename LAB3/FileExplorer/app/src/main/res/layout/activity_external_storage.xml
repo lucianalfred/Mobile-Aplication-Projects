@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp"
+    android:gravity="center_horizontal">
+
+    <!-- Rótulo -->
+    <TextView
+        android:id="@+id/external_storage_label"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Digite algum texto para gravar no armazenamento externo, depois leia novamente:"
+        android:textSize="16sp"
+        android:layout_marginBottom="12dp" />
+
+    <!-- Campo de entrada de texto -->
+    <EditText
+        android:id="@+id/external_storage_input"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Digite aqui..."
+        android:layout_marginBottom="12dp"
+        android:inputType="textMultiLine" />
+
+    <!-- Botão para escrever -->
+    <Button
+        android:id="@+id/external_storage_write_button"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Gravar no ficheiro"
+        android:layout_marginBottom="8dp"
+        android:backgroundTint="@android:color/holo_blue_dark"
+        android:textColor="@android:color/white" />
+
+    <!-- Botão para ler -->
+    <Button
+        android:id="@+id/external_storage_read_button"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Ler do ficheiro"
+        android:layout_marginBottom="12dp"
+        android:backgroundTint="@android:color/holo_green_dark"
+        android:textColor="@android:color/white" />
+
+    <!-- Área de saída -->
+    <TextView
+        android:id="@+id/external_storage_output"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="(O texto gravado será mostrado aqui)"
+        android:textSize="15sp"
+        android:textColor="@android:color/black"
+        android:layout_marginTop="16dp" />
+
+</LinearLayout>

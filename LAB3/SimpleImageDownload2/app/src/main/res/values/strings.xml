@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">SimpleImageDownload</string>
+    <string name="download_started">Download iniciado...</string>
+    <string name="download_success">Download concluído com sucesso!</string>
+    <string name="download_failed_stream">Falha ao ler o stream de imagem.</string>
+    <string name="download_failed">Erro no download.</string>
+    <string name="action_settings">Settings</string>
+    <string name="download_file">Download file Thread + Handler</string>
+    <string name="click_to_start">click to start</string>
+    <string name="download_file_async">Download File AsyncTask</string>
+</resources>
